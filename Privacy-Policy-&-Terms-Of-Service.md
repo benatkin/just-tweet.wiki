@@ -1,0 +1,1 @@
+Your account will only be used to provide an interface to post a tweet. Information will be collected in logs for debugging purposes only. Information such as tweets and usernames is not saved to a database. Information will not be shared with third parties. You shall not hold justtweet responsible for unforeseen glitches.
